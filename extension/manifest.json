@@ -40,7 +40,7 @@
   ],
   "credits": {
     "origin": "third-party",
-    "line": "Runs OfficeCLI 1.0.163 by OfficeCLI (iOfficeAI) (Apache-2.0). Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "line": "Runs OfficeCLI 1.0.163 by OfficeCLI (iOfficeAI) (Apache-2.0); extension by the Baranzini Lab.",
     "components": "Runtime: third-party OfficeCLI by iOfficeAI, with goworm credited in the upstream NOTICE. Word, Excel, PowerPoint and Word Forms guidance adapted from OfficeCLI at fecece3ee6054f419d2e8ecca899d7498142d417 under Apache-2.0. The lab authored the wrapper and suite guide.",
     "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
   }
