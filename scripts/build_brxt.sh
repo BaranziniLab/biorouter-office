@@ -123,7 +123,7 @@ with zipfile.ZipFile(sys.argv[1]) as bundle:
     entry_point = json.loads(bundle.read("manifest.json"))["entry_point"]
 required = ["manifest.json", "README.md", "pyproject.toml", "uv.lock", entry_point, "LICENSE", "NOTICE",
             "licenses/OfficeCLI/LICENSE", "licenses/OfficeCLI/NOTICE",
-            "licenses/OfficeCLI/THIRD-PARTY-NOTICES.txt", "bin/officecli-mac-arm64"]
+            "licenses/OfficeCLI/THIRD-PARTY-NOTICES.txt", "bin/officecli-mac-arm64", "icon.svg"]
 missing = [r for r in required if r not in names]
 if not any(n.startswith("src/") for n in names):
     missing.append("src/")

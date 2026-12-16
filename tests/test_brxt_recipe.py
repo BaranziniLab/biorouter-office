@@ -45,7 +45,7 @@ class BrxtRecipeTest(unittest.TestCase):
             f'PINNED_ENGINE = {{"officecli-mac-arm64": "{hashlib.sha256(binary).hexdigest()}"}}\n',
         )
         for name in (
-            "README.md", "LICENSE", "NOTICE",
+            "README.md", "LICENSE", "NOTICE", "icon.svg",
             "licenses/OfficeCLI/LICENSE", "licenses/OfficeCLI/NOTICE",
             "licenses/OfficeCLI/THIRD-PARTY-NOTICES.txt",
             "src/a.py", "src/a/member.py", "src/a/pyproject.toml", "uv.lock",

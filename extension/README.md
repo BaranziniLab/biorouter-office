@@ -109,7 +109,7 @@ disable logging.
 
 ## Provenance and credits
 
-Runs OfficeCLI 1.0.163 by OfficeCLI (iOfficeAI) (Apache-2.0).
+Runs OfficeCLI 1.0.163 by OfficeCLI (iOfficeAI) (Apache-2.0); extension by the Baranzini Lab.
 
 The program below does the work; the Baranzini Lab wrote the extension around it.
 
